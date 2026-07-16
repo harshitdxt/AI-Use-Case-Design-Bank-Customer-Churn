@@ -1,0 +1,87 @@
+
+============================================================
+            AI USE CASE DESIGN REPORT
+============================================================
+
+Business Problem
+----------------
+Banks lose valuable customers every year due to customer churn.
+Identifying customers who are likely to leave helps the bank
+take preventive actions and improve customer retention.
+
+Business Objective
+------------------
+Develop an AI-powered solution that predicts customers who are
+at high risk of churning so the bank can provide personalized
+retention strategies.
+
+Dataset Summary
+---------------
+Total Customers      : 10000
+Total Features       : 12
+Target Column        : churn
+Missing Values       : 0
+Duplicate Records    : 0
+
+Required Data
+-------------
+• Customer Demographics
+• Credit Score
+• Country
+• Gender
+• Age
+• Tenure
+• Account Balance
+• Number of Products
+• Credit Card Status
+• Active Membership
+• Estimated Salary
+
+Recommended AI Approach
+-----------------------
+Supervised Machine Learning (Classification)
+
+Possible Algorithms
+-------------------
+• Logistic Regression
+• Decision Tree
+• Random Forest
+• XGBoost (Future Improvement)
+
+Expected AI Output
+------------------
+For every customer, the AI system predicts:
+
+• Churn Probability
+• High / Medium / Low Risk
+• Customers needing immediate attention
+
+Business Benefits
+-----------------
+• Reduce customer churn
+• Improve customer retention
+• Increase customer lifetime value
+• Better marketing decisions
+• Reduce operational cost
+
+Potential Risks
+---------------
+• Biased historical data
+• Incorrect predictions
+• Data privacy concerns
+• Model performance may decline over time
+
+Ethical Considerations
+----------------------
+• Protect customer privacy
+• Ensure fair predictions
+• Avoid discrimination
+• Use customer data responsibly
+
+Overall Assessment
+------------------
+AI Solution Recommended
+
+============================================================
+End of Report
+============================================================
